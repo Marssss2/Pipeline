@@ -7,3 +7,11 @@
 2026-01-30 20:40:06,669 | INFO | Pipeline started
 2026-01-30 20:40:06,670 | INFO | No CSV files found in raw folder
 2026-01-30 20:40:06,670 | INFO | Pipeline finished
+2026-01-30 20:46:09,975 | INFO | Pipeline started
+2026-01-30 20:46:09,976 | INFO | Processing file: clean_data.csv
+2026-01-30 20:46:10,004 | INFO | Saved processed file: processed_20260130_204609.csv
+2026-01-30 20:46:10,008 | INFO | Archived raw file: clean_data.csv
+2026-01-30 20:46:10,011 | INFO | Processing file: raw_data.csv
+2026-01-30 20:46:10,031 | INFO | Saved processed file: processed_20260130_204610.csv
+2026-01-30 20:46:10,037 | INFO | Archived raw file: raw_data.csv
+2026-01-30 20:46:10,040 | INFO | Pipeline finished
